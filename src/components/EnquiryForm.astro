@@ -1,0 +1,63 @@
+---
+import { t, ta, type Lang } from '../i18n/utils';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const f = (s: string) => t(lang, `pages.enquiry.form.${s}`);
+const buyerTypes = ta<string[]>(lang, 'pages.enquiry.form.buyerTypes');
+const models = ta<string[]>(lang, 'pages.enquiry.form.models');
+const categories = [...ta<string[]>(lang, 'pages.products.items'), f('other')];
+const input = 'mt-2 w-full border border-brand-900/20 bg-white px-4 py-3 text-brand-900 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold';
+const label = 'block text-sm font-medium text-brand-900';
+---
+<form id="enquiry-form" class="grid gap-5 sm:grid-cols-2" novalidate={false}
+  data-lang={lang} data-success={f('success')} data-error={f('error')} data-notconfigured={f('notConfigured')} data-sending={f('sending')}>
+  <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+  <label class={label}>{f('name')} *<input name="name" required autocomplete="name" class={input} /></label>
+  <label class={label}>{f('company')} *<input name="company" required autocomplete="organization" class={input} /></label>
+  <label class={label}>{f('email')} *<input name="email" type="email" required autocomplete="email" class={input} /></label>
+  <label class={label}>{f('phone')}<input name="phone" type="tel" autocomplete="tel" class={input} /></label>
+  <label class={label}>{f('country')} *<input name="country" required autocomplete="country-name" class={input} /></label>
+  <label class={label}>{f('buyerType')} *
+    <select name="buyer_type" required class={input}><option value="">{f('select')}</option>{buyerTypes.map((o) => <option>{o}</option>)}</select>
+  </label>
+  <label class={label}>{f('category')} *
+    <select name="product_category" required class={input}><option value="">{f('select')}</option>{categories.map((o) => <option>{o}</option>)}</select>
+  </label>
+  <label class={label}>{f('model')}
+    <select name="production_model" class={input}><option value="">{f('select')}</option>{models.map((o) => <option>{o}</option>)}</select>
+  </label>
+  <label class={label}>{f('quantity')}<input name="quantity" class={input} /></label>
+  <label class={`${label} sm:col-span-2`}>{f('message')} *<textarea name="message" required rows="5" class={input}></textarea></label>
+  <div class="sm:col-span-2 flex flex-wrap items-center gap-4">
+    <button type="submit" class="bg-brand-900 text-white font-medium px-8 py-3.5 rounded-full hover:bg-brand-700 transition disabled:opacity-60">{f('submit')}</button>
+    <p class="text-xs text-brand-800/60">{f('required')}</p>
+  </div>
+  <p id="enquiry-status" role="status" aria-live="polite" class="sm:col-span-2 text-sm"></p>
+</form>
+
+<script>
+  import { submitEnquiry } from '../lib/enquiry';
+  const form = document.getElementById('enquiry-form') as HTMLFormElement | null;
+  const status = document.getElementById('enquiry-status');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.reportValidity() || !status) return;
+    const btn = form.querySelector('button[type="submit"]') as HTMLButtonElement;
+    const original = btn.textContent;
+    const data: Record<string, string> = { language: form.dataset.lang ?? '' };
+    new FormData(form).forEach((v, k) => { data[k] = String(v); });
+    if (data.botcheck) return;
+    btn.disabled = true; btn.textContent = form.dataset.sending ?? '';
+    status.textContent = '';
+    const result = await submitEnquiry(data);
+    btn.disabled = false; btn.textContent = original;
+    if (result.ok) {
+      status.className = 'sm:col-span-2 text-sm text-brand-700';
+      status.textContent = form.dataset.success ?? '';
+      form.reset();
+    } else {
+      status.className = 'sm:col-span-2 text-sm text-red-700';
+      status.textContent = (result.reason === 'not-configured' ? form.dataset.notconfigured : form.dataset.error) ?? '';
+    }
+  });
+</script>

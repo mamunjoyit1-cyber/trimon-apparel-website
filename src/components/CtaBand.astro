@@ -1,0 +1,12 @@
+---
+import { withBase, t, type Lang } from '../i18n/utils';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<section class="bg-brand-900 text-white text-center">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6 py-20">
+    <h2 class="font-serif text-3xl md:text-4xl">{t(lang, 'home.cta.title')}</h2>
+    <p class="mt-4 text-white/75">{t(lang, 'home.cta.text')}</p>
+    <a href={withBase(`/${lang}/enquiry/`)} class="inline-block mt-8 bg-gold text-brand-900 font-semibold px-8 py-3.5 rounded-full hover:bg-white transition">{t(lang, 'home.cta.button')}</a>
+  </div>
+</section>

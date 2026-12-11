@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase, t, getLangs, languages } from '../i18n/utils';
+---
+<BaseLayout lang="en" title="404 | TRIMON APPAREL">
+  <div class="min-h-[50vh] flex flex-col items-center justify-center gap-4 p-8 text-center">
+    <h1 class="font-serif text-5xl text-brand-900">404</h1>
+    <p class="text-brand-800/80">{t('en', 'notfound.title')} · {t('en', 'notfound.text')}</p>
+    <div class="flex gap-4 mt-2">
+      {getLangs().map((l) => <a href={withBase(`/${l}/`)} class="px-4 py-2 border border-brand-900/30 rounded-full hover:bg-brand-900 hover:text-white transition">{languages[l]}</a>)}
+    </div>
+  </div>
+</BaseLayout>

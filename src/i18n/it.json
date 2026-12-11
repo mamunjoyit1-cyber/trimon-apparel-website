@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "title": "TRIMON APPAREL | Dall'idea alla creazione",
+    "description": "Buying house, sourcing e produzione di abbigliamento per buyer internazionali e locali."
+  },
+  "brand": {
+    "name": "TRIMON APPAREL",
+    "parent": "Una divisione di TRIMON GLOBAL",
+    "tagline": "Dall'idea alla creazione."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "products": "Prodotti",
+    "services": "Servizi",
+    "factory": "Capacità produttiva",
+    "samples": "Collezione campioni",
+    "quality": "Garanzia della qualità",
+    "enquiry": "Richiesta buyer",
+    "contact": "Contatti"
+  },
+  "home": {
+    "placeholder": "",
+    "hero": {
+      "eyebrow": "Buying house · Sourcing · Produzione di abbigliamento",
+      "text": "Un partner affidabile per buyer internazionali e locali del Bangladesh, dalla prima idea alla consegna finale.",
+      "primary": "Invia una richiesta",
+      "secondary": "Scopri i servizi"
+    },
+    "intro": {
+      "eyebrow": "Chi siamo",
+      "title": "Un unico partner per tutto il percorso del tuo capo",
+      "text": "TRIMON APPAREL, divisione di TRIMON GLOBAL, unisce l'esperienza di una buying house, un sourcing affidabile e la produzione, così i buyer lavorano con un solo team dall'idea alla creazione."
+    },
+    "services": {
+      "eyebrow": "Cosa facciamo",
+      "title": "I nostri servizi",
+      "items": [
+        {
+          "title": "Buying House",
+          "text": "Coordiniamo prodotti adatti, partner di produzione affidabili e prezzi competitivi in base alle esigenze di buyer internazionali e locali, gestendo l'intero processo dall'inizio fino al completamento dell'ordine."
+        },
+        {
+          "title": "Sourcing",
+          "text": "Selezioniamo tessuti, accessori e finiture in base al design, al budget e agli standard di qualità del buyer, coordinandoci con i nostri partner di produzione per garantire un sourcing adeguato."
+        },
+        {
+          "title": "Produzione",
+          "text": "Grazie alla capacità produttiva della nostra fabbrica e dei nostri Factory Owner Partner, gestiamo la produzione dei capi secondo le specifiche, i tempi e gli standard di qualità del buyer."
+        }
+      ],
+      "more": "Vedi tutti i servizi"
+    },
+    "models": {
+      "eyebrow": "Come lavoriamo",
+      "title": "Modelli di produzione flessibili",
+      "text": "Ogni ordine è diverso. Lavoriamo con il modello più adatto al tuo.",
+      "items": [
+        {
+          "title": "Full Package",
+          "text": "Ci occupiamo di tutto: materiali, produzione e consegna."
+        },
+        {
+          "title": "Materiali forniti dal buyer o dalla buying house",
+          "text": "Tu o la tua buying house fornite i materiali e noi ci concentriamo sulla confezione dei capi."
+        }
+      ]
+    },
+    "buyers": {
+      "eyebrow": "Chi serviamo",
+      "title": "I buyer con cui lavoriamo",
+      "items": [
+        {
+          "title": "Buyer internazionali",
+          "text": "Brand, importatori e uffici acquisti che cercano un partner affidabile in Bangladesh."
+        },
+        {
+          "title": "Buyer locali del Bangladesh",
+          "text": "Brand e aziende locali che vogliono capi di qualità e una comunicazione semplice e diretta."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Il nostro processo",
+      "title": "Dall'idea alla creazione",
+      "steps": [
+        {
+          "title": "Idea e richiesta",
+          "text": "Ci racconti la tua idea e le tue esigenze."
+        },
+        {
+          "title": "Campionatura",
+          "text": "Sviluppiamo i campioni per la tua approvazione."
+        },
+        {
+          "title": "Produzione",
+          "text": "Produciamo con controlli di qualità lungo il percorso."
+        },
+        {
+          "title": "Consegna",
+          "text": "Il tuo ordine viene spedito nei tempi previsti."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Pronto a iniziare il tuo prossimo ordine?",
+      "text": "Raccontaci il tuo prodotto e ti risponderemo.",
+      "button": "Invia una richiesta"
+    },
+    "bmodel": {
+      "eyebrow": "Come funziona",
+      "title": "Il nostro modello di business",
+      "top": {
+        "title": "TRIMON APPAREL",
+        "text": "Coordinamento centrale · Gestione dei buyer · Sourcing · Qualità"
+      },
+      "own": {
+        "title": "La nostra produzione",
+        "text": "Attività produttive"
+      },
+      "buyers": {
+        "title": "Buyer internazionali e locali",
+        "text": "Capi finiti e consegna degli ordini"
+      },
+      "longterm": {
+        "title": "Factory Owner Partner a lungo termine",
+        "text": "Fabbriche partner dedicate"
+      },
+      "orderbased": {
+        "title": "Fabbriche partner per singolo ordine",
+        "text": "Selezionate per ogni ordine"
+      }
+    }
+  },
+  "footer": {
+    "explore": "Esplora",
+    "company": "TRIMON GLOBAL",
+    "rights": "Tutti i diritti riservati."
+  },
+  "header": {
+    "menu": "Menu",
+    "close": "Chiudi il menu",
+    "language": "Lingua"
+  },
+  "common": {
+    "comingSoon": "Questa pagina arriverà presto.",
+    "back": "Torna alla home",
+    "placeholder": "Segnaposto · da confermare",
+    "draft": "Bozza · da confermare",
+    "photoSoon": "Foto in arrivo",
+    "skip": "Vai al contenuto"
+  },
+  "pages": {
+    "about": {
+      "hero": {
+        "eyebrow": "Chi siamo",
+        "title": "Chi è TRIMON APPAREL",
+        "text": "Divisione di TRIMON GLOBAL, nata per collegare i buyer a una produzione di abbigliamento affidabile."
+      },
+      "story": {
+        "title": "Chi siamo",
+        "p": [
+          "TRIMON APPAREL è la divisione abbigliamento di TRIMON GLOBAL. Operiamo come buying house, partner di sourcing e produttore per buyer internazionali e locali del Bangladesh.",
+          "Il nostro obiettivo è semplice: offrire a ogni buyer un team affidabile che porti un'idea dalla concezione alla creazione, con una comunicazione chiara in ogni fase."
+        ]
+      },
+      "network": {
+        "eyebrow": "La nostra rete produttiva",
+        "title": "Un modello produttivo ibrido",
+        "text": "Per servire bene ogni ordine, combiniamo tre fonti di produzione.",
+        "items": [
+          {
+            "title": "Factory Owner Partner a lungo termine",
+            "text": "Proprietari di fabbriche di fiducia che lavorano con noi nel lungo periodo e conoscono i nostri standard."
+          },
+          {
+            "title": "Fabbriche partner per singolo ordine",
+            "text": "Fabbriche selezionate per ordini specifici, quando un prodotto o un volume richiede un abbinamento particolare."
+          },
+          {
+            "title": "La nostra produzione",
+            "text": "Le nostre attività produttive, dove controlliamo direttamente il processo."
+          }
+        ]
+      },
+      "why": {
+        "title": "Perché i buyer lavorano con noi",
+        "items": [
+          {
+            "title": "Un unico referente",
+            "text": "Un solo team gestisce il tuo ordine dalla richiesta alla consegna."
+          },
+          {
+            "title": "Modelli flessibili",
+            "text": "Full Package o materiali forniti dal buyer, in base all'ordine."
+          },
+          {
+            "title": "La fabbrica giusta per ogni ordine",
+            "text": "Abbiniamo ogni ordine alla fonte di produzione più adatta."
+          },
+          {
+            "title": "Attenzione alla qualità",
+            "text": "La qualità viene controllata e coordinata durante tutta la produzione."
+          }
+        ]
+      }
+    },
+    "services": {
+      "hero": {
+        "eyebrow": "Cosa facciamo",
+        "title": "I nostri servizi",
+        "text": "Buying house, sourcing e produzione, coordinati da un unico team."
+      },
+      "points": [
+        [
+          "Abbinamento tra prodotti e fabbriche giuste",
+          "Supporto su costi e negoziazione dei prezzi",
+          "Follow-up dell'ordine dall'inizio al completamento"
+        ],
+        [
+          "Tessuti, accessori e finiture",
+          "In linea con design, budget e qualità",
+          "Coordinamento con i nostri partner di produzione"
+        ],
+        [
+          "Produzione nella nostra fabbrica e nelle fabbriche partner",
+          "Pianificazione secondo i tuoi tempi",
+          "Controlli di qualità durante la produzione"
+        ]
+      ]
+    },
+    "products": {
+      "hero": {
+        "eyebrow": "Prodotti",
+        "title": "I nostri prodotti",
+        "text": "Categorie di capi che selezioniamo e produciamo, secondo il tuo design e le tue specifiche."
+      },
+      "items": [
+        "T-shirt e polo",
+        "Camicie",
+        "Pantaloni e shorts",
+        "Maglieria",
+        "Giacche e capispalla",
+        "Abbigliamento sportivo"
+      ],
+      "cardText": "Realizzato secondo il design e le specifiche del buyer.",
+      "note": "Cerchi qualcos'altro? Inviaci le tue esigenze."
+    },
+    "factory": {
+      "hero": {
+        "eyebrow": "Le nostre capacità",
+        "title": "Capacità produttiva",
+        "text": "Una panoramica delle capacità produttive alla base di TRIMON APPAREL."
+      },
+      "sources": {
+        "title": "Fonti di produzione"
+      },
+      "fields": {
+        "title": "Panoramica dello stabilimento",
+        "note": "I dettagli segnalati come segnaposto saranno aggiornati quando saranno disponibili informazioni confermate sulla fabbrica.",
+        "labels": [
+          "Sede della fabbrica",
+          "Capacità produttiva",
+          "Linee di produzione",
+          "Forza lavoro",
+          "Macchinari principali",
+          "Specializzazione di prodotto",
+          "Quantità minima d'ordine",
+          "Tempi di consegna tipici"
+        ]
+      },
+      "photos": {
+        "title": "Foto della fabbrica"
+      }
+    },
+    "samples": {
+      "hero": {
+        "eyebrow": "Campioni",
+        "title": "Collezione campioni",
+        "text": "Come sviluppiamo i campioni insieme a te e una vetrina del nostro lavoro di campionatura."
+      },
+      "process": {
+        "title": "Come funziona la campionatura",
+        "steps": [
+          {
+            "title": "Condividi le tue esigenze",
+            "text": "Invia il tuo design, la scheda tecnica o un campione di riferimento."
+          },
+          {
+            "title": "Sviluppo del campione",
+            "text": "Sviluppiamo il campione con la fonte di produzione adatta."
+          },
+          {
+            "title": "Revisione e feedback",
+            "text": "Esamini il campione e ci invii i tuoi commenti."
+          },
+          {
+            "title": "Approvazione",
+            "text": "Una volta approvato, l'ordine passa in produzione."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Dettagli sulla campionatura",
+        "labels": [
+          "Tipi di campione disponibili",
+          "Tempi di realizzazione del campione",
+          "Costi dei campioni",
+          "Quantità minima per i campioni"
+        ]
+      },
+      "showcase": {
+        "title": "Vetrina dei campioni"
+      }
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Qualità",
+        "title": "Garanzia della qualità",
+        "text": "Come coordiniamo la qualità, dai materiali alla consegna finale."
+      },
+      "approach": {
+        "title": "Il nostro approccio",
+        "text": "La qualità viene controllata e coordinata durante tutta la produzione, sia nella nostra produzione sia nelle fabbriche partner."
+      },
+      "stages": {
+        "title": "Punti di controllo qualità",
+        "items": [
+          {
+            "title": "Controllo dei materiali",
+            "text": "Tessuti, accessori e finiture vengono controllati prima della produzione."
+          },
+          {
+            "title": "Controlli in linea",
+            "text": "La produzione viene controllata durante la lavorazione."
+          },
+          {
+            "title": "Ispezione finale",
+            "text": "I capi finiti vengono ispezionati prima della consegna."
+          }
+        ]
+      },
+      "details": {
+        "title": "Dettagli sulla qualità",
+        "labels": [
+          "Certificazioni",
+          "Standard di ispezione",
+          "Test interni",
+          "Conformità e audit"
+        ]
+      }
+    },
+    "enquiry": {
+      "hero": {
+        "eyebrow": "Richiesta buyer",
+        "title": "Richiesta buyer",
+        "text": "Raccontaci il tuo prodotto e le tue esigenze. Esamineremo la tua richiesta e ti risponderemo."
+      },
+      "form": {
+        "name": "Nome e cognome",
+        "company": "Azienda / Brand",
+        "email": "Indirizzo email",
+        "phone": "Telefono / WhatsApp (facoltativo)",
+        "country": "Paese",
+        "buyerType": "Tipo di buyer",
+        "buyerTypes": [
+          "Buyer internazionale",
+          "Buyer locale del Bangladesh"
+        ],
+        "category": "Categoria di prodotto",
+        "other": "Altro",
+        "model": "Modello di produzione",
+        "models": [
+          "Full Package",
+          "Materiali forniti dal buyer o dalla buying house",
+          "Non ancora deciso"
+        ],
+        "quantity": "Quantità stimata (facoltativo)",
+        "message": "Le tue esigenze",
+        "select": "Seleziona",
+        "submit": "Invia richiesta",
+        "sending": "Invio in corso…",
+        "success": "Grazie. La tua richiesta è stata inviata.",
+        "error": "Qualcosa è andato storto. Riprova o contattaci direttamente.",
+        "notConfigured": "Il modulo di richiesta non è ancora attivo. Contattaci direttamente.",
+        "required": "I campi con * sono obbligatori"
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Contatti",
+        "title": "Contattaci",
+        "text": "Saremo felici di sentirti."
+      },
+      "labels": {
+        "email": "Email",
+        "phone": "Telefono",
+        "whatsapp": "WhatsApp",
+        "address": "Indirizzo",
+        "hours": "Orari di lavoro"
+      },
+      "orderTitle": "Hai un ordine in mente?",
+      "orderText": "Inviaci una richiesta buyer con i dettagli del tuo prodotto."
+    }
+  },
+  "notfound": {
+    "title": "Pagina non trovata",
+    "text": "La pagina che cerchi non esiste.",
+    "back": "Torna alla home"
+  }
+}

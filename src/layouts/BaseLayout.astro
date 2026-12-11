@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import { t, getLangs, withBase, type Lang } from '../i18n/utils';
+import { navItems } from '../data/nav';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+interface Props { lang: Lang; page?: string; title?: string; description?: string }
+const { lang, page = '', title, description } = Astro.props;
+
+const item = navItems.find((n) => n.slug === page && n.slug);
+const pageTitle = title ?? (item ? `${t(lang, `nav.${item.key}`)} | TRIMON APPAREL` : t(lang, 'meta.title'));
+const pageDesc = description ?? (item ? t(lang, `pages.${item.key}.hero.text`) : t(lang, 'meta.description'));
+const site = Astro.site!;
+const path = (l: string) => `/${l}/${page ? page + '/' : ''}`;
+const canonical = new URL(withBase(path(lang)), site).href;
+const ogImage = new URL(withBase('/og-image.png'), site).href;
+const locales = { en: 'en_US', bn: 'bn_BD', it: 'it_IT' } as const;
+// Stay hidden from search engines until real content is ready: set PUBLIC_ALLOW_INDEX=true at build time to go live.
+const allowIndex = import.meta.env.PUBLIC_ALLOW_INDEX === 'true';
+const orgJson = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'TRIMON APPAREL',
+  parentOrganization: { '@type': 'Organization', name: 'TRIMON GLOBAL' },
+  url: new URL(withBase('/'), site).href,
+  logo: new URL(withBase('/logo-apparel.png'), site).href,
+  slogan: t('en', 'brand.tagline'),
+};
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDesc} />
+    {!allowIndex && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#0f3a27" />
+    <link rel="canonical" href={canonical} />
+    {getLangs().map((l) => <link rel="alternate" hreflang={l} href={new URL(withBase(path(l)), site).href} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(withBase(path('en')), site).href} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TRIMON APPAREL" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={locales[lang]} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href={withBase('/favicon.png')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    {page === '' && <script type="application/ld+json" set:html={JSON.stringify(orgJson)} />}
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-gold focus:text-brand-900 focus:px-4 focus:py-2">{t(lang, 'common.skip')}</a>
+    <Header lang={lang} page={page} />
+    <main id="main" class="flex-1"><slot /></main>
+    <Footer lang={lang} />
+  </body>
+</html>

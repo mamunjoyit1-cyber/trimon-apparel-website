@@ -1,0 +1,16 @@
+---
+import { withBase, getLangs, languages, type Lang } from '../i18n/utils';
+interface Props { lang: Lang; page?: string }
+const { lang, page = '' } = Astro.props;
+---
+<div class="flex items-center gap-1 text-sm" role="group" aria-label="Language">
+  {getLangs().map((l) => (
+    <a
+      href={withBase(`/${l}/${page ? page + '/' : ''}`)}
+      hreflang={l}
+      lang={l}
+      aria-current={l === lang ? 'true' : undefined}
+      class:list={['px-2.5 py-1 rounded-full transition', l === lang ? 'bg-brand-900 text-white' : 'text-brand-800 hover:bg-brand-100']}
+    >{languages[l]}</a>
+  ))}
+</div>

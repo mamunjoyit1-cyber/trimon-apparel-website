@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { withBase, t, ta, getLangs, type Lang } from '../../i18n/utils';
+
+export function getStaticPaths() { return getLangs().map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+const k = (s: string) => t(lang, `pages.products.${s}`);
+const items = ta<string[]>(lang, 'pages.products.items');
+---
+<BaseLayout lang={lang} page="products">
+  <PageHero eyebrow={k('hero.eyebrow')} title={k('hero.title')} text={k('hero.text')} />
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((name, i) => (
+        <article class="bg-white border border-brand-900/10 hover:border-gold transition">
+          <div class="aspect-[4/3] bg-brand-100 flex items-center justify-center">
+            <span class="font-serif text-5xl text-gold-dark">{String(i + 1).padStart(2, '0')}</span>
+          </div>
+          <div class="p-6">
+            <h2 class="font-serif text-xl text-brand-900">{name}</h2>
+            <p class="mt-2 text-sm text-brand-800/80">{k('cardText')}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="mt-14 text-center">
+      <p class="text-brand-800/80">{k('note')}</p>
+      <a href={withBase(`/${lang}/enquiry/`)} class="inline-block mt-5 bg-brand-900 text-white font-medium px-7 py-3 rounded-full hover:bg-brand-700 transition">{t(lang, 'nav.enquiry')}</a>
+    </div>
+  </section>
+</BaseLayout>

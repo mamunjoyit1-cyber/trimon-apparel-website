@@ -1,0 +1,30 @@
+---
+import { t, type Lang } from '../i18n/utils';
+import SectionTitle from './SectionTitle.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const k = (s: string) => t(lang, `home.bmodel.${s}`);
+---
+<section class="mx-auto max-w-6xl px-4 sm:px-6 py-20 md:py-28">
+  <SectionTitle center eyebrow={k('eyebrow')} title={k('title')} />
+  <div class="mt-14 flex flex-col items-center gap-3">
+    <div class="w-full max-w-xl bg-brand-900 text-white text-center p-6">
+      <p class="font-serif text-2xl text-gold">{k('top.title')}</p>
+      <p class="mt-2 text-sm text-white/80">{k('top.text')}</p>
+    </div>
+    <span class="text-gold text-2xl" aria-hidden="true">↓</span>
+    <div class="w-full grid gap-4 md:grid-cols-3">
+      {['longterm', 'orderbased', 'own'].map((n) => (
+        <div class="bg-white border border-gold text-center p-6">
+          <p class="font-serif text-xl text-brand-900">{k(`${n}.title`)}</p>
+          <p class="mt-2 text-sm text-brand-800/80">{k(`${n}.text`)}</p>
+        </div>
+      ))}
+    </div>
+    <span class="text-gold text-2xl" aria-hidden="true">↓</span>
+    <div class="w-full max-w-xl bg-brand-900 text-white text-center p-6">
+      <p class="font-serif text-xl text-gold">{k('buyers.title')}</p>
+      <p class="mt-2 text-sm text-white/80">{k('buyers.text')}</p>
+    </div>
+  </div>
+</section>

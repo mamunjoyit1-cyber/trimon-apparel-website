@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import FieldGrid from '../../components/FieldGrid.astro';
+import PhotoSlots from '../../components/PhotoSlots.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { t, ta, getLangs, type Lang } from '../../i18n/utils';
+
+export function getStaticPaths() { return getLangs().map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+type Item = { title: string; text: string };
+const k = (s: string) => t(lang, `pages.samples.${s}`);
+const steps = ta<Item[]>(lang, 'pages.samples.process.steps');
+const labels = ta<string[]>(lang, 'pages.samples.terms.labels');
+---
+<BaseLayout lang={lang} page="samples">
+  <PageHero eyebrow={k('hero.eyebrow')} title={k('hero.title')} text={k('hero.text')} />
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+    <SectionTitle center title={k('process.title')} />
+    <ol class="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      {steps.map((s, i) => (
+        <li class="text-center">
+          <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-900 text-gold font-serif text-xl">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="font-serif text-lg text-brand-900 mt-5">{s.title}</h3>
+          <p class="mt-2 text-sm text-brand-800/80 leading-relaxed">{s.text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="bg-brand-100">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+      <SectionTitle title={k('terms.title')} />
+      <div class="mt-10"><FieldGrid lang={lang} labels={labels} /></div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+    <SectionTitle title={k('showcase.title')} />
+    <div class="mt-10"><PhotoSlots lang={lang} /></div>
+  </section>
+
+  <CtaBand lang={lang} />
+</BaseLayout>

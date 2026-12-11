@@ -1,0 +1,9 @@
+---
+// Visible marker for information that is not confirmed yet. Remove usage once real data exists.
+import { t, type Lang } from '../i18n/utils';
+interface Props { lang: Lang; draft?: boolean }
+const { lang, draft = false } = Astro.props;
+---
+<span data-placeholder class="inline-block border border-dashed border-gold bg-gold/10 text-brand-800 text-xs px-3 py-1 rounded-full">
+  {t(lang, draft ? 'common.draft' : 'common.placeholder')}
+</span>

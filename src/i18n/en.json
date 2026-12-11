@@ -1,0 +1,411 @@
+{
+  "meta": {
+    "title": "TRIMON APPAREL | From Concept to Creation",
+    "description": "Garments buying house, sourcing and manufacturing partner for international and local buyers."
+  },
+  "brand": {
+    "name": "TRIMON APPAREL",
+    "parent": "A division of TRIMON GLOBAL",
+    "tagline": "From Concept to Creation."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "services": "Services",
+    "factory": "Factory Capabilities",
+    "samples": "Sample Collection",
+    "quality": "Quality Assurance",
+    "enquiry": "Buyer Enquiry",
+    "contact": "Contact"
+  },
+  "home": {
+    "placeholder": "",
+    "hero": {
+      "eyebrow": "Garments Buying House · Sourcing · Manufacturing",
+      "text": "A trusted partner for international and Bangladesh local buyers, from the first idea to final delivery.",
+      "primary": "Send Buyer Enquiry",
+      "secondary": "Explore Services"
+    },
+    "intro": {
+      "eyebrow": "About us",
+      "title": "One partner for your entire garment journey",
+      "text": "TRIMON APPAREL, a division of TRIMON GLOBAL, brings buying house expertise, reliable sourcing and manufacturing together, so buyers deal with one team from concept to creation."
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Our Services",
+      "items": [
+        {
+          "title": "Buying House",
+          "text": "We coordinate the right products, reliable factory partners and competitive prices to match the needs of international and local buyers, and manage the whole process from the start until the order is completed."
+        },
+        {
+          "title": "Sourcing",
+          "text": "We source fabrics, trims and accessories to the buyer's design, budget and quality requirements, coordinating with our factory partners to make sure the sourcing is right."
+        },
+        {
+          "title": "Manufacturing",
+          "text": "Using the production capacity of our own factory and our Factory Owner Partners, we manage garment production to the buyer's specification, timeline and quality requirements."
+        }
+      ],
+      "more": "View all services"
+    },
+    "models": {
+      "eyebrow": "How we work",
+      "title": "Flexible Production Models",
+      "text": "Each order is different. We work in the model that fits yours.",
+      "items": [
+        {
+          "title": "Full Package",
+          "text": "We take care of everything: materials, production and delivery."
+        },
+        {
+          "title": "Buyer House Supplied Materials",
+          "text": "You or your buying house supply the materials, and we focus on making the garments."
+        }
+      ]
+    },
+    "buyers": {
+      "eyebrow": "Who we serve",
+      "title": "Buyers We Work With",
+      "items": [
+        {
+          "title": "International Buyers",
+          "text": "Brands, importers and buying offices looking for a dependable partner in Bangladesh."
+        },
+        {
+          "title": "Bangladesh Local Buyers",
+          "text": "Local brands and businesses who need quality garments with close, easy communication."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Our process",
+      "title": "From Concept to Creation",
+      "steps": [
+        {
+          "title": "Concept & Enquiry",
+          "text": "You share your idea and requirements."
+        },
+        {
+          "title": "Sampling",
+          "text": "We develop samples for your approval."
+        },
+        {
+          "title": "Production",
+          "text": "We produce with quality checks along the way."
+        },
+        {
+          "title": "Delivery",
+          "text": "Your order is shipped on schedule."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to start your next order?",
+      "text": "Tell us about your product and we will get back to you.",
+      "button": "Send Buyer Enquiry"
+    },
+    "bmodel": {
+      "eyebrow": "How it works",
+      "title": "Our Business Model",
+      "top": {
+        "title": "TRIMON APPAREL",
+        "text": "Central coordination · Buyer management · Sourcing · Quality"
+      },
+      "own": {
+        "title": "Our Production",
+        "text": "Manufacturing operations"
+      },
+      "buyers": {
+        "title": "International & Local Buyers",
+        "text": "Finished garments and order delivery"
+      },
+      "longterm": {
+        "title": "Long-term Factory Owner Partners",
+        "text": "Dedicated partner factories"
+      },
+      "orderbased": {
+        "title": "Order-based Factory Partners",
+        "text": "Selected for each order"
+      }
+    }
+  },
+  "footer": {
+    "explore": "Explore",
+    "company": "TRIMON GLOBAL",
+    "rights": "All rights reserved."
+  },
+  "header": {
+    "menu": "Menu",
+    "close": "Close menu",
+    "language": "Language"
+  },
+  "common": {
+    "comingSoon": "This page is coming soon.",
+    "back": "Back to home",
+    "placeholder": "Placeholder · to be confirmed",
+    "draft": "Draft · to be confirmed",
+    "photoSoon": "Photo coming soon",
+    "skip": "Skip to content"
+  },
+  "pages": {
+    "about": {
+      "hero": {
+        "eyebrow": "About us",
+        "title": "About TRIMON APPAREL",
+        "text": "A division of TRIMON GLOBAL, built to connect buyers with reliable garment production."
+      },
+      "story": {
+        "title": "Who we are",
+        "p": [
+          "TRIMON APPAREL is the garments division of TRIMON GLOBAL. We work as a buying house, sourcing partner and manufacturer for international buyers and Bangladesh local buyers.",
+          "Our aim is simple: give every buyer one dependable team that takes an idea from concept to creation, with clear communication at every step."
+        ]
+      },
+      "network": {
+        "eyebrow": "Our production network",
+        "title": "A hybrid production model",
+        "text": "To serve each order well, we combine three sources of production.",
+        "items": [
+          {
+            "title": "Long-term Factory Owner Partners",
+            "text": "Trusted factory owners who work with us over the long term and know our standards."
+          },
+          {
+            "title": "Order-based Factory Partners",
+            "text": "Factories selected for specific orders, when a product or volume needs a particular fit."
+          },
+          {
+            "title": "Our Own Production",
+            "text": "Our own manufacturing operations, where we control the process directly."
+          }
+        ]
+      },
+      "why": {
+        "title": "Why buyers work with us",
+        "items": [
+          {
+            "title": "One point of contact",
+            "text": "One team manages your order from enquiry to delivery."
+          },
+          {
+            "title": "Flexible models",
+            "text": "Full Package or buyer-supplied materials, depending on the order."
+          },
+          {
+            "title": "The right factory for each order",
+            "text": "We match every order with the production source that suits it best."
+          },
+          {
+            "title": "Quality focus",
+            "text": "Quality is checked and coordinated throughout production."
+          }
+        ]
+      }
+    },
+    "services": {
+      "hero": {
+        "eyebrow": "What we do",
+        "title": "Our Services",
+        "text": "Buying house, sourcing and manufacturing, coordinated by one team."
+      },
+      "points": [
+        [
+          "Matching products with the right factories",
+          "Costing and price negotiation support",
+          "Order follow-up from start to completion"
+        ],
+        [
+          "Fabrics, trims and accessories",
+          "Aligned with design, budget and quality",
+          "Coordination with our factory partners"
+        ],
+        [
+          "Production at our own factory and partner factories",
+          "Planning to your timeline",
+          "Quality checks during production"
+        ]
+      ]
+    },
+    "products": {
+      "hero": {
+        "eyebrow": "Products",
+        "title": "Our Products",
+        "text": "Garment categories we source and produce, made to your design and specification."
+      },
+      "items": [
+        "T-shirts & Polo Shirts",
+        "Shirts",
+        "Trousers & Shorts",
+        "Knitwear",
+        "Jackets & Outerwear",
+        "Activewear"
+      ],
+      "cardText": "Made to the buyer's design and specification.",
+      "note": "Looking for something else? Send us your requirements."
+    },
+    "factory": {
+      "hero": {
+        "eyebrow": "Our capabilities",
+        "title": "Factory Capabilities",
+        "text": "An overview of the production capabilities behind TRIMON APPAREL."
+      },
+      "sources": {
+        "title": "Production sources"
+      },
+      "fields": {
+        "title": "Facility overview",
+        "note": "Items marked as placeholders will be updated once confirmed factory information is available.",
+        "labels": [
+          "Factory location",
+          "Production capacity",
+          "Production lines",
+          "Workforce",
+          "Key machinery",
+          "Product specialisation",
+          "Minimum order quantity",
+          "Typical lead time"
+        ]
+      },
+      "photos": {
+        "title": "Factory photos"
+      }
+    },
+    "samples": {
+      "hero": {
+        "eyebrow": "Samples",
+        "title": "Sample Collection",
+        "text": "How we develop samples with you, and a showcase of our sample work."
+      },
+      "process": {
+        "title": "How sampling works",
+        "steps": [
+          {
+            "title": "Share your requirements",
+            "text": "Send your design, tech pack or a reference sample."
+          },
+          {
+            "title": "Sample development",
+            "text": "We develop the sample with the right production source."
+          },
+          {
+            "title": "Review and feedback",
+            "text": "You review the sample and share your comments."
+          },
+          {
+            "title": "Approval",
+            "text": "Once approved, the order moves to production."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Sampling details",
+        "labels": [
+          "Sample types offered",
+          "Sample lead time",
+          "Sample charges",
+          "Minimum quantity for samples"
+        ]
+      },
+      "showcase": {
+        "title": "Sample showcase"
+      }
+    },
+    "quality": {
+      "hero": {
+        "eyebrow": "Quality",
+        "title": "Quality Assurance",
+        "text": "How we coordinate quality from materials to final delivery."
+      },
+      "approach": {
+        "title": "Our approach",
+        "text": "Quality is checked and coordinated throughout production, across our own production and our partner factories."
+      },
+      "stages": {
+        "title": "Quality checkpoints",
+        "items": [
+          {
+            "title": "Material checks",
+            "text": "Fabrics, trims and accessories are checked before production."
+          },
+          {
+            "title": "In-line checks",
+            "text": "Production is checked during manufacturing."
+          },
+          {
+            "title": "Final inspection",
+            "text": "Finished garments are inspected before delivery."
+          }
+        ]
+      },
+      "details": {
+        "title": "Quality details",
+        "labels": [
+          "Certifications",
+          "Inspection standard",
+          "In-house testing",
+          "Compliance and audits"
+        ]
+      }
+    },
+    "enquiry": {
+      "hero": {
+        "eyebrow": "Buyer Enquiry",
+        "title": "Buyer Enquiry",
+        "text": "Tell us about your product and requirements. We will review your enquiry and get back to you."
+      },
+      "form": {
+        "name": "Full name",
+        "company": "Company / Brand",
+        "email": "Email address",
+        "phone": "Phone / WhatsApp (optional)",
+        "country": "Country",
+        "buyerType": "Buyer type",
+        "buyerTypes": [
+          "International buyer",
+          "Bangladesh local buyer"
+        ],
+        "category": "Product category",
+        "other": "Other",
+        "model": "Production model",
+        "models": [
+          "Full Package",
+          "Buyer House Supplied Materials",
+          "Not sure yet"
+        ],
+        "quantity": "Estimated quantity (optional)",
+        "message": "Your requirements",
+        "select": "Please select",
+        "submit": "Send enquiry",
+        "sending": "Sending…",
+        "success": "Thank you. Your enquiry has been sent.",
+        "error": "Something went wrong. Please try again or contact us directly.",
+        "notConfigured": "The enquiry form is not active yet. Please contact us directly.",
+        "required": "Fields marked * are required"
+      }
+    },
+    "contact": {
+      "hero": {
+        "eyebrow": "Contact",
+        "title": "Contact Us",
+        "text": "We would be glad to hear from you."
+      },
+      "labels": {
+        "email": "Email",
+        "phone": "Phone",
+        "whatsapp": "WhatsApp",
+        "address": "Address",
+        "hours": "Business hours"
+      },
+      "orderTitle": "Have an order in mind?",
+      "orderText": "Send us a buyer enquiry with your product details."
+    }
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "back": "Back to home"
+  }
+}

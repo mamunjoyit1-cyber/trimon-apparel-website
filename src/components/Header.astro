@@ -1,0 +1,54 @@
+---
+import { withBase, t, type Lang } from '../i18n/utils';
+import { navItems } from '../data/nav';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+interface Props { lang: Lang; page?: string }
+const { lang, page = '' } = Astro.props;
+const href = (slug: string) => withBase(`/${lang}/${slug ? slug + '/' : ''}`);
+---
+<header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur border-b border-brand-900/10">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+    <a href={href('')} class="shrink-0" aria-label="TRIMON APPAREL">
+      <img src={withBase('/logo-apparel.png')} alt="TRIMON APPAREL" class="h-14 w-auto" width="130" height="122" />
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-6 text-sm font-medium" aria-label="Main">
+      {navItems.filter((n) => n.slug !== 'enquiry').map((n) => (
+        <a href={href(n.slug)} class:list={['py-2 border-b-2 transition hover:text-brand-700', page === n.slug ? 'border-gold text-brand-900' : 'border-transparent text-brand-800']}>{t(lang, `nav.${n.key}`)}</a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <div class="hidden md:block"><LanguageSwitcher lang={lang} page={page} /></div>
+      <a href={href('enquiry')} class="hidden xl:inline-block bg-brand-900 text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-brand-700 transition">{t(lang, 'nav.enquiry')}</a>
+      <button id="menu-btn" type="button" class="xl:hidden p-2 -mr-2 text-brand-900" aria-expanded="false" aria-controls="mobile-menu" aria-label={t(lang, 'header.menu')}>
+        <svg id="icon-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="icon-close" class="hidden" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden xl:hidden border-t border-brand-900/10 bg-ivory">
+    <nav class="mx-auto max-w-7xl px-4 sm:px-6 py-4 flex flex-col" aria-label="Mobile">
+      {navItems.map((n) => (
+        <a href={href(n.slug)} class:list={['py-3 border-b border-brand-900/10 text-base', page === n.slug ? 'text-brand-900 font-semibold' : 'text-brand-800']}>{t(lang, `nav.${n.key}`)}</a>
+      ))}
+      <div class="pt-4 md:hidden"><LanguageSwitcher lang={lang} page={page} /></div>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const open = document.getElementById('icon-open');
+  const close = document.getElementById('icon-close');
+  const set = (show: boolean) => {
+    menu?.classList.toggle('hidden', !show);
+    open?.classList.toggle('hidden', show);
+    close?.classList.toggle('hidden', !show);
+    btn?.setAttribute('aria-expanded', String(show));
+  };
+  btn?.addEventListener('click', () => set(menu?.classList.contains('hidden') ?? false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+</script>

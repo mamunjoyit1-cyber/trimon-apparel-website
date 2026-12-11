@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import BusinessModel from '../../components/BusinessModel.astro';
+import { withBase, t, ta, getLangs, type Lang } from '../../i18n/utils';
+
+export function getStaticPaths() {
+  return getLangs().map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+type Item = { title: string; text: string };
+const services = ta<Item[]>(lang, 'home.services.items');
+const models = ta<Item[]>(lang, 'home.models.items');
+const buyers = ta<Item[]>(lang, 'home.buyers.items');
+const steps = ta<Item[]>(lang, 'home.process.steps');
+const num = (i: number) => String(i + 1).padStart(2, '0');
+---
+<BaseLayout lang={lang}>
+  <Hero lang={lang} />
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+    <SectionTitle eyebrow={t(lang, 'home.intro.eyebrow')} title={t(lang, 'home.intro.title')} text={t(lang, 'home.intro.text')} />
+  </section>
+
+  <section class="bg-white border-y border-brand-900/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+      <SectionTitle eyebrow={t(lang, 'home.services.eyebrow')} title={t(lang, 'home.services.title')} />
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        {services.map((s, i) => (
+          <article class="p-8 border border-brand-900/10 bg-ivory hover:border-gold transition">
+            <p class="font-serif text-3xl text-gold-dark">{num(i)}</p>
+            <h3 class="font-serif text-xl text-brand-900 mt-4">{s.title}</h3>
+            <p class="mt-3 text-brand-800/80 leading-relaxed">{s.text}</p>
+          </article>
+        ))}
+      </div>
+      <a href={withBase(`/${lang}/services/`)} class="inline-block mt-10 text-brand-700 font-medium border-b border-gold pb-0.5 hover:text-brand-900">{t(lang, 'home.services.more')} →</a>
+    </div>
+  </section>
+
+  <BusinessModel lang={lang} />
+
+  <section class="bg-brand-900 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+      <SectionTitle light eyebrow={t(lang, 'home.models.eyebrow')} title={t(lang, 'home.models.title')} text={t(lang, 'home.models.text')} />
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        {models.map((m) => (
+          <article class="p-8 border border-white/15">
+            <h3 class="font-serif text-2xl text-gold">{m.title}</h3>
+            <p class="mt-3 text-white/80 leading-relaxed">{m.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+    <SectionTitle eyebrow={t(lang, 'home.buyers.eyebrow')} title={t(lang, 'home.buyers.title')} />
+    <div class="mt-12 grid gap-6 md:grid-cols-2">
+      {buyers.map((b) => (
+        <article class="p-8 bg-white border-l-4 border-gold">
+          <h3 class="font-serif text-xl text-brand-900">{b.title}</h3>
+          <p class="mt-3 text-brand-800/80 leading-relaxed">{b.text}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-brand-100">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-28">
+      <SectionTitle center eyebrow={t(lang, 'home.process.eyebrow')} title={t(lang, 'home.process.title')} />
+      <ol class="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        {steps.map((s, i) => (
+          <li class="text-center">
+            <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-brand-900 text-gold font-serif text-xl">{num(i)}</span>
+            <h3 class="font-serif text-lg text-brand-900 mt-5">{s.title}</h3>
+            <p class="mt-2 text-sm text-brand-800/80 leading-relaxed">{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="bg-brand-900 text-white text-center">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 py-20">
+      <h2 class="font-serif text-3xl md:text-4xl">{t(lang, 'home.cta.title')}</h2>
+      <p class="mt-4 text-white/75">{t(lang, 'home.cta.text')}</p>
+      <a href={withBase(`/${lang}/enquiry/`)} class="inline-block mt-8 bg-gold text-brand-900 font-semibold px-8 py-3.5 rounded-full hover:bg-white transition">{t(lang, 'home.cta.button')}</a>
+    </div>
+  </section>
+</BaseLayout>

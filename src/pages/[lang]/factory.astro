@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import FieldGrid from '../../components/FieldGrid.astro';
+import PhotoSlots from '../../components/PhotoSlots.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { t, ta, getLangs, type Lang } from '../../i18n/utils';
+
+export function getStaticPaths() { return getLangs().map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang;
+type Item = { title: string; text: string };
+const k = (s: string) => t(lang, `pages.factory.${s}`);
+const sources = ta<Item[]>(lang, 'pages.about.network.items');
+const labels = ta<string[]>(lang, 'pages.factory.fields.labels');
+---
+<BaseLayout lang={lang} page="factory">
+  <PageHero eyebrow={k('hero.eyebrow')} title={k('hero.title')} text={k('hero.text')} />
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+    <SectionTitle title={k('sources.title')} />
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      {sources.map((s, i) => (
+        <article class="p-8 border border-brand-900/10 bg-white hover:border-gold transition">
+          <p class="font-serif text-3xl text-gold-dark">{String(i + 1).padStart(2, '0')}</p>
+          <h3 class="font-serif text-xl text-brand-900 mt-4">{s.title}</h3>
+          <p class="mt-3 text-brand-800/80 leading-relaxed">{s.text}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-brand-100">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+      <SectionTitle title={k('fields.title')} text={k('fields.note')} />
+      <div class="mt-10"><FieldGrid lang={lang} labels={labels} /></div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 sm:px-6 py-20 md:py-24">
+    <SectionTitle title={k('photos.title')} />
+    <div class="mt-10"><PhotoSlots lang={lang} /></div>
+  </section>
+
+  <CtaBand lang={lang} />
+</BaseLayout>

@@ -1,0 +1,20 @@
+---
+// Temporary "coming soon" page. A real file such as about.astro overrides it automatically.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase, t, getLangs, type Lang } from '../../i18n/utils';
+import { navItems, pageSlugs } from '../../data/nav';
+
+export function getStaticPaths() {
+  return getLangs().flatMap((lang) => pageSlugs.map((page) => ({ params: { lang, page } })));
+}
+const lang = Astro.params.lang as Lang;
+const page = Astro.params.page as string;
+const item = navItems.find((n) => n.slug === page)!;
+---
+<BaseLayout lang={lang} page={page}>
+  <div class="min-h-[50vh] flex flex-col items-center justify-center gap-4 p-8 text-center">
+    <h1 class="font-serif text-4xl md:text-5xl text-brand-900">{t(lang, `nav.${item.key}`)}</h1>
+    <p class="text-brand-800/70">{t(lang, 'common.comingSoon')}</p>
+    <a href={withBase(`/${lang}/`)} class="text-brand-700 underline">{t(lang, 'common.back')}</a>
+  </div>
+</BaseLayout>
